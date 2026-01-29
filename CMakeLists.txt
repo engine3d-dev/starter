@@ -8,9 +8,15 @@ build_application(
 
     PACKAGES
     glfw3
-    fmt
+    Vulkan
+    glm
+    stb
+    vulkan-cpp
 
     LINK_PACKAGES
     glfw
-    fmt::fmt
+    Vulkan::Vulkan
+    glm::glm
+    stb::stb
+    vulkan-cpp
 )
